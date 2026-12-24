@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Bubbles Pets Salon, Muwaileh Commercial, Sharjah. Gentle dog and cat grooming, boarding, daycare and supplies. Book online in a minute.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%232ab7a9'/%3E%3Cg fill='white'%3E%3Cellipse cx='6' cy='10' rx='1.8' ry='2.4'/%3E%3Cellipse cx='9.5' cy='6.8' rx='1.9' ry='2.6'/%3E%3Cellipse cx='14.5' cy='6.8' rx='1.9' ry='2.6'/%3E%3Cellipse cx='18' cy='10' rx='1.8' ry='2.4'/%3E%3Cpath d='M12 11.4c3 0 5.6 2.7 5.6 5.2 0 1.8-1.4 3-3.3 3-.9 0-1.4-.3-2.3-.3s-1.4.3-2.3.3c-1.9 0-3.3-1.2-3.3-3 0-2.5 2.6-5.2 5.6-5.2Z'/%3E%3C/g%3E%3C/svg%3E">
+<title>Bubbles Pets Salon — Muwaileh, Sharjah | Book Grooming Online</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:#f2faf8;--surface:#fff;--surface-alt:#e3f4f0;--text:#0b3b3f;--dim:#4d6f72;
+  --border:#cfe8e2;--accent:#0e7c74;--accent-strong:#0b3b3f;--aqua:#2ab7a9;
+  --coral:#ff7a59;--coral-ink:#c23a1d;--sunny:#ffc24b;--on-accent:#fff;--radius:20px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#07272b;--surface:#0d383d;--surface-alt:#11444a;--text:#eafaf7;--dim:#a8c8c4;
+  --border:#1d565d;--accent:#2ab7a9;--accent-strong:#eafaf7;--coral:#ff8a6b;--coral-ink:#ffb59f;--on-accent:#04252a}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Nunito Sans",system-ui,sans-serif;font-size:16px;line-height:1.5;
+  padding-bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 76px)}
+@media(min-width:768px){body{padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}}
+h1,h2,h3,.display{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.12;margin:0}
+p{margin:0}
+a{color:inherit}
+img{display:block;max-width:100%}
+button{font:inherit;cursor:pointer}
+button,select,summary,input,textarea{min-height:2.75rem}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1rem}
+.ribbon{background:var(--accent-strong);color:var(--bg);text-align:center;padding:.5rem 1rem;font-size:.85rem;font-weight:600}
+@media(prefers-color-scheme:dark){.ribbon{background:#0d383d;color:#eafaf7}}
+header{position:sticky;top:0;z-index:30;border-bottom:1px solid var(--border);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px)}
+.header-in{display:flex;align-items:center;gap:.75rem;padding:.65rem 0}
+.logo{width:2.5rem;height:2.5rem;flex:none;display:grid;place-items:center;border-radius:50%;background:var(--aqua);color:#fff}
+.brand{line-height:1.15;min-width:0}
+.brand b{font-family:"Baloo 2",sans-serif;font-size:1.15rem;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand span{font-size:.75rem;color:var(--dim)}
+nav{margin-left:auto;display:none;gap:1.4rem;font-weight:700;font-size:.95rem}
+nav a{text-decoration:none;padding:.5rem 0}
+nav a:hover{color:var(--accent)}
+@media(min-width:820px){nav{display:flex}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border:0;border-radius:999px;
+  padding:.7rem 1.4rem;font-family:"Baloo 2",sans-serif;font-weight:700;font-size:1.05rem;text-decoration:none;transition:filter .15s}
+.btn:hover{filter:brightness(1.06)}
+.btn-coral{background:var(--coral);color:#fff;box-shadow:0 4px 14px rgb(255 122 89/.35)}
+.btn-accent{background:var(--accent);color:var(--on-accent)}
+.btn-outline{background:transparent;border:2px solid var(--accent);color:var(--accent);padding:.6rem 1.3rem}
+.header-book{margin-left:auto}
+@media(min-width:820px){.header-book{margin-left:0}}
+.hero{position:relative;display:grid;gap:2rem;align-items:center;padding:2.4rem 0 2.8rem}
+@media(min-width:860px){.hero{grid-template-columns:1fr 1fr;padding:3.6rem 0}}
+.bubble{position:absolute;border:2px solid color-mix(in srgb,var(--aqua) 35%,transparent);border-radius:50%;pointer-events:none;animation:float 5s ease-in-out infinite}
+.bubble.b1{width:6rem;height:6rem;left:-2rem;top:1.5rem}
+.bubble.b2{width:2.6rem;height:2.6rem;left:34%;top:.4rem;border-color:color-mix(in srgb,var(--coral) 35%,transparent);animation-duration:7.5s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.status{display:inline-flex;align-items:center;gap:.5rem;background:var(--surface-alt);color:var(--accent);
+  font-weight:700;font-size:.9rem;padding:.35rem .85rem;border-radius:999px;margin-bottom:.9rem}
+.dot{width:.55rem;height:.55rem;border-radius:50%;background:var(--coral)}
+.dot.open{background:#10b981}
+.hero h1{font-size:clamp(2.2rem,6vw,3.3rem);font-weight:800}
+.hero h1 .hl{color:var(--accent)}
+.lede{margin-top:1rem;font-size:1.13rem;color:var(--dim);max-width:32rem}
+.rating{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .9rem;margin-top:1.2rem;font-weight:700}
+.stars{color:var(--sunny);display:inline-flex;gap:2px}
+.rating span:last-child{color:var(--dim);font-weight:600}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.7rem}
+.hero-cta .btn{padding:.85rem 1.6rem;font-size:1.15rem}
+.rescue-note{display:flex;gap:.55rem;max-width:29rem;margin-top:1.3rem;font-size:.92rem;color:var(--dim)}
+.rescue-note svg{flex:none;margin-top:.15rem;color:var(--coral-ink)}
+.hero-img{position:relative;max-width:30rem;width:100%;margin:0 auto}
+@media(min-width:860px){.hero-img{max-width:none}}
+.hero-img img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10rem 10rem 2rem 2rem;box-shadow:0 18px 40px rgb(11 59 63/.22)}
+.hero-badge{position:absolute;left:1rem;bottom:-1rem;display:flex;gap:.75rem;align-items:center;background:var(--surface);
+  border-radius:1rem;padding:.7rem 1rem;box-shadow:0 10px 26px rgb(11 59 63/.18)}
+.hero-badge .ic{width:2.5rem;height:2.5rem;display:grid;place-items:center;border-radius:50%;background:color-mix(in srgb,var(--sunny) 28%,transparent);color:var(--coral-ink)}
+.hero-badge b{font-family:"Baloo 2",sans-serif;display:block;line-height:1.15}
+.hero-badge span{font-size:.85rem;color:var(--dim)}
+.trust{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;padding:1rem 0}
+@media(min-width:1024px){.trust{grid-template-columns:repeat(4,1fr)}}
+.trust div{background:var(--surface);border-radius:var(--radius);padding:1rem;box-shadow:0 2px 8px rgb(11 59 63/.06)}
+.trust b{font-family:"Baloo 2",sans-serif;font-size:1.12rem;display:block}
+.trust p{font-size:.88rem;color:var(--dim);margin-top:.2rem}
+section.block{padding:2.4rem 0;scroll-margin-top:5.5rem}
+.sec-title{font-size:1.9rem;font-weight:800}
+.sec-sub{color:var(--dim);max-width:38rem;margin-top:.3rem}
+.sec-head{margin-bottom:1.4rem}
+.services{display:grid;gap:1.2rem}
+@media(min-width:640px){.services{grid-template-columns:1fr 1fr}}
+@media(min-width:1024px){.services{grid-template-columns:repeat(3,1fr)}}
+.card{display:flex;flex-direction:column;overflow:hidden;background:var(--surface);border-radius:var(--radius);box-shadow:0 2px 10px rgb(11 59 63/.07)}
+.card img{height:11rem;width:100%;object-fit:cover}
+.card-body{padding:1.2rem;display:flex;flex-direction:column;flex:1}
+.card-top{display:flex;justify-content:space-between;gap:.6rem;align-items:flex-start}
+.card h3{font-size:1.3rem}
+.dur{flex:none;background:var(--surface-alt);color:var(--accent);font-size:.75rem;font-weight:700;padding:.2rem .65rem;border-radius:999px}
+.card .blurb{color:var(--dim);font-size:.92rem;margin-top:.45rem}
+.card ul{list-style:none;margin:.8rem 0 0;padding:0;font-size:.92rem;display:grid;gap:.3rem}
+.card li{display:flex;gap:.5rem;align-items:center}
+.card li svg{color:var(--aqua);flex:none}
+.card .btn{margin-top:1.2rem;width:100%}
+.fineprint{font-size:.85rem;color:var(--dim);margin-top:1rem}
+.how{background:var(--accent-strong);color:var(--bg);border-radius:2rem;padding:2.4rem 1.5rem}
+@media(prefers-color-scheme:dark){.how{background:#0d383d;color:#eafaf7}}
+.how h2{font-size:1.9rem}
+.how-grid{display:grid;gap:1.5rem;margin-top:1.5rem}
+@media(min-width:820px){.how-grid{grid-template-columns:repeat(3,1fr)}}
+.how b{font-family:"Baloo 2",sans-serif;font-size:1.25rem;color:var(--sunny);display:block}
+.how p{opacity:.92;margin-top:.25rem}
+.split{display:grid;gap:2rem;align-items:center}
+@media(min-width:860px){.split{grid-template-columns:1fr 1fr}}
+.split img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:2rem;box-shadow:0 14px 32px rgb(11 59 63/.18)}
+.big-text{font-size:1.1rem;color:var(--dim);margin-top:.8rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.praise{display:grid;gap:1rem}
+@media(min-width:820px){.praise{grid-template-columns:repeat(3,1fr)}}
+.praise figure{margin:0;background:var(--surface);border-radius:var(--radius);padding:1.25rem;box-shadow:0 2px 8px rgb(11 59 63/.06)}
+.praise figcaption{font-family:"Baloo 2",sans-serif;font-size:1.15rem;font-weight:700;margin-top:.5rem}
+.praise blockquote{margin:.3rem 0 0;color:var(--dim);font-size:.92rem}
+.book-card{background:var(--surface);border-radius:2rem;padding:1.4rem;box-shadow:0 8px 28px rgb(11 59 63/.1)}
+@media(min-width:820px){.book-card{padding:2rem}}
+.book-grid{display:grid;gap:2rem}
+@media(min-width:1024px){.book-grid{grid-template-columns:1fr 1fr}}
+fieldset{border:0;margin:0;padding:0}
+fieldset+fieldset{margin-top:1.6rem}
+legend{font-family:"Baloo 2",sans-serif;font-size:1.15rem;font-weight:700;padding:0;margin-bottom:.7rem}
+.pick-grid{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.pick{border:2px solid var(--border);background:transparent;color:var(--text);border-radius:1rem;
+  padding:.7rem .8rem;font-weight:700;text-align:left;min-height:3rem}
+.pick:hover{border-color:var(--aqua)}
+.pick[aria-pressed="true"]{border-color:var(--accent);background:var(--surface-alt)}
+.seg{display:flex;gap:.5rem}
+.seg .pick{flex:1;text-align:center;border-radius:999px;text-transform:capitalize}
+label{display:block;font-size:.88rem;font-weight:700;margin:.9rem 0 .3rem}
+label .opt{color:var(--dim);font-weight:600}
+input,select,textarea{width:100%;border:2px solid var(--border);background:var(--bg);color:var(--text);
+  border-radius:.8rem;padding:.6rem .8rem;font:inherit;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--aqua)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+@media(max-width:480px){.two{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{border:2px solid var(--border);background:transparent;color:var(--text);border-radius:999px;padding:.45rem 1rem;font-weight:600}
+.chip[aria-pressed="true"]{border-color:var(--coral);background:color-mix(in srgb,var(--coral) 12%,transparent);color:var(--coral-ink)}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-top:.8rem}
+@media(min-width:640px){.slots{grid-template-columns:repeat(4,1fr)}}
+.slot{border:2px solid var(--border);background:transparent;color:var(--text);border-radius:.8rem;padding:.6rem .3rem;font-weight:700}
+.slot:hover:not(:disabled){border-color:var(--aqua)}
+.slot[aria-pressed="true"]{border-color:var(--coral);background:var(--coral);color:#fff}
+.slot:disabled{opacity:.4;text-decoration:line-through;cursor:not-allowed}
+.hint{font-size:.88rem;color:var(--dim);margin-top:.5rem}
+.error{display:none;margin-top:1.2rem;background:color-mix(in srgb,var(--coral) 14%,transparent);color:var(--coral-ink);
+  font-weight:700;border-radius:.8rem;padding:.75rem 1rem}
+.error.show{display:block}
+.submit{width:100%;margin-top:1.4rem;padding:1rem;font-size:1.25rem}
+.center-note{text-align:center;font-size:.88rem;color:var(--dim);margin-top:.7rem}
+.confirm{display:none}
+.confirm.show{display:block}
+.confirm .ok{display:inline-flex;gap:.45rem;align-items:center;background:color-mix(in srgb,#10b981 16%,transparent);
+  color:#047857;font-weight:700;border-radius:999px;padding:.35rem .9rem}
+@media(prefers-color-scheme:dark){.confirm .ok{color:#6ee7b7}}
+.confirm h3{font-size:1.8rem;margin-top:1rem}
+.confirm dl{display:grid;gap:.8rem;margin:1.2rem 0}
+@media(min-width:640px){.confirm dl{grid-template-columns:1fr 1fr}}
+.confirm dt{font-size:.85rem;color:var(--dim)}
+.confirm dd{margin:0;font-weight:700}
+.confirm .ref{font-family:"Baloo 2",sans-serif;font-size:1.3rem;letter-spacing:.04em}
+.btn-wa{background:#25d366;color:#06351a}
+.link-btn{background:none;border:0;color:var(--dim);font-family:"Baloo 2",sans-serif;font-weight:700;text-decoration:underline;padding:.7rem .5rem}
+address{font-style:normal;display:grid;gap:1rem;margin-top:1.2rem}
+address p{display:flex;gap:.75rem;align-items:flex-start}
+address svg{color:var(--accent);flex:none;margin-top:.15rem}
+address a{font-weight:700;text-decoration:underline;text-decoration-color:var(--aqua);text-decoration-thickness:2px;text-underline-offset:4px;padding:.15rem 0}
+.hours{background:var(--surface);border-radius:var(--radius);padding:1.4rem;box-shadow:0 2px 8px rgb(11 59 63/.06)}
+.hours h3{font-size:1.3rem}
+.hours ul{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.7rem}
+.hours li{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--border);padding-bottom:.7rem}
+.hours li:last-child{border:0;padding:0}
+.hours b{font-family:"Baloo 2",sans-serif}
+.hours img{margin-top:1.2rem;height:10rem;width:100%;object-fit:cover;border-radius:1rem}
+details{background:var(--surface);border-radius:var(--radius);padding:.4rem 1.25rem;box-shadow:0 2px 8px rgb(11 59 63/.06);margin-bottom:.75rem}
+summary{cursor:pointer;list-style:none;font-family:"Baloo 2",sans-serif;font-size:1.12rem;font-weight:700;
+  display:flex;align-items:center;padding:.55rem 0}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-left:auto;color:var(--accent);font-size:1.4rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--dim);padding:0 0 1rem}
+.pitch{background:var(--surface-alt);border-radius:2rem;padding:2.4rem 1.5rem}
+.pitch h2{font-size:1.9rem}
+.pitch .big-text{max-width:48rem}
+.pitch-grid{display:grid;gap:1rem;margin-top:1.5rem}
+@media(min-width:820px){.pitch-grid{grid-template-columns:repeat(3,1fr)}}
+.pitch-grid div{background:var(--surface);border-radius:var(--radius);padding:1.2rem}
+.pitch-grid b{font-family:"Baloo 2",sans-serif;font-size:1.12rem;display:block}
+.pitch-grid p{font-size:.9rem;color:var(--dim);margin-top:.25rem}
+footer{padding:2.4rem 0 1rem;font-size:.88rem;color:var(--dim)}
+footer b{font-family:"Baloo 2",sans-serif;font-size:1rem;color:var(--text);display:block;margin-bottom:.5rem}
+footer p{max-width:48rem}
+.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:30;border-top:1px solid var(--border);
+  background:color-mix(in srgb,var(--surface) 96%,transparent);backdrop-filter:blur(8px);
+  padding:.7rem 1rem calc(.7rem + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.mobile-bar .in{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;max-width:72rem;margin:0 auto}
+.mobile-bar .btn{font-size:1.12rem;padding:.8rem}
+@media(min-width:768px){.mobile-bar{display:none}}
+</style>
+</head>
+<body>
+
+<div class="ribbon">Demo concept built for Bubbles Pets Salon — this is what their booking page could look like.</div>
+
+<header>
+  <div class="wrap header-in">
+    <span class="logo" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><ellipse cx="5" cy="10" rx="2" ry="2.6" transform="rotate(-18 5 10)"/><ellipse cx="9.2" cy="6.4" rx="2.1" ry="2.8" transform="rotate(-6 9.2 6.4)"/><ellipse cx="14.8" cy="6.4" rx="2.1" ry="2.8" transform="rotate(6 14.8 6.4)"/><ellipse cx="19" cy="10" rx="2" ry="2.6" transform="rotate(18 19 10)"/><path d="M12 11.2c3.2 0 6 2.9 6 5.6 0 1.9-1.5 3.2-3.6 3.2-1 0-1.5-.3-2.4-.3s-1.4.3-2.4.3C7.5 20 6 18.7 6 16.8c0-2.7 2.8-5.6 6-5.6Z"/></svg></span>
+    <div class="brand"><b>Bubbles Pets Salon</b><span>Muwaileh Commercial, Sharjah</span></div>
+    <nav aria-label="Page sections">
+      <a href="#services">Services</a><a href="#rescue">Rescue</a><a href="#visit">Visit us</a>
+    </nav>
+    <a class="btn btn-coral header-book" href="#book">Book now</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="bubble b1" aria-hidden="true"></div>
+    <div class="bubble b2" aria-hidden="true"></div>
+    <div>
+      <p class="status"><span class="dot" id="statusDot"></span><span id="statusText">Checking hours…</span></p>
+      <h1>A spa day for your pet, <span class="hl">booked in a minute.</span></h1>
+      <p class="lede">Gentle grooming for dogs and cats in Muwaileh — plus boarding, daycare and supplies.
+        No more waiting on Instagram replies: pick a time, we confirm.</p>
+      <p class="rating">
+        <span class="stars" role="img" aria-label="Rated 4.8 out of 5 stars">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z"/></svg>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z"/></svg>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z"/></svg>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z"/></svg>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z"/></svg>
+        </span>
+        4.8 <span>from 240+ Google reviews</span>
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-coral" href="#book">Book an appointment</a>
+        <a class="btn btn-outline" href="tel:+97167675045">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.5 2.9.7a2 2 0 0 1 1.6 2Z"/></svg>
+          06 767 5045
+        </a>
+      </div>
+      <p class="rescue-note">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3.4 1-4.5 2.5C10.9 4 9.3 3 7.5 3A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7 7-7Z"/></svg>
+        <span><strong>50% of every service and purchase</strong> goes towards helping homeless animals of the UAE.</span>
+      </p>
+    </div>
+    <div class="hero-img">
+      <img src="assets/bath-dog.jpg" alt="Small dog covered in soap bubbles during a bath at a grooming salon">
+      <div class="hero-badge">
+        <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><ellipse cx="5" cy="10" rx="2" ry="2.6" transform="rotate(-18 5 10)"/><ellipse cx="9.2" cy="6.4" rx="2.1" ry="2.8" transform="rotate(-6 9.2 6.4)"/><ellipse cx="14.8" cy="6.4" rx="2.1" ry="2.8" transform="rotate(6 14.8 6.4)"/><ellipse cx="19" cy="10" rx="2" ry="2.6" transform="rotate(18 19 10)"/><path d="M12 11.2c3.2 0 6 2.9 6 5.6 0 1.9-1.5 3.2-3.6 3.2-1 0-1.5-.3-2.4-.3s-1.4.3-2.4.3C7.5 20 6 18.7 6 16.8c0-2.7 2.8-5.6 6-5.6Z"/></svg></span>
+        <div><b>Dogs &amp; cats welcome</b><span>Gentle, knowledgeable groomers</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust strip -->
+  <section class="trust" aria-label="Why Bubbles">
+    <div><b>Extremely clean</b><p>Sanitised premises, noted again and again by reviewers</p></div>
+    <div><b>Gentle handling</b><p>Kind, knowledgeable staff who take their time</p></div>
+    <div><b>Quick &amp; detailed</b><p>Fast service with attention to the small details</p></div>
+    <div><b>Rescue at heart</b><p>Half of proceeds help homeless UAE animals</p></div>
+  </section>
+
+  <!-- Services -->
+  <section class="block" id="services">
+    <div class="sec-head">
+      <h2 class="sec-title">Services</h2>
+      <p class="sec-sub">Tap a service to start booking it. Prices depend on breed, size and coat — the salon confirms
+        your price before your visit, no surprises at the counter.</p>
+    </div>
+    <div class="services" id="serviceCards"></div>
+    <p class="fineprint">Demo photos shown; the real page would use the salon's own. Exact durations are part of this demo concept — the salon sets the final details.</p>
+  </section>
+
+  <!-- How it works -->
+  <section class="how">
+    <h2>Booking without the DM wait</h2>
+    <div class="how-grid">
+      <div><b>1. Pick a time</b><p>Choose a service and a slot that fits your day — no back-and-forth messages.</p></div>
+      <div><b>2. We confirm</b><p>Your booking lands straight in the salon's WhatsApp. They confirm time and price before you come in.</p></div>
+      <div><b>3. Drop off &amp; relax</b><p>Your pet gets pampered; you get a call when they're ready for pickup.</p></div>
+    </div>
+  </section>
+
+  <!-- Rescue -->
+  <section class="block split" id="rescue">
+    <img src="assets/daycare.jpg" alt="Dogs playing together in a supervised indoor play area" loading="lazy">
+    <div>
+      <h2 class="sec-title">Every groom helps a homeless animal</h2>
+      <p class="big-text">In the salon's own words: <em>“We got everything your pet needs from grooming to pet food,
+        accessories etc. Every service or purchase done in our store, 50% of it goes towards helping
+        homeless animals of the UAE.”</em></p>
+      <p class="big-text">Book a bath, buy a bag of food, and half of it goes to rescue work. Follow the rescue side
+        to see the animals you're helping.</p>
+      <div class="btn-row">
+        <a class="btn btn-coral" href="https://www.instagram.com/bubbles.petsrescue/" target="_blank" rel="noreferrer">@bubbles.petsrescue</a>
+        <a class="btn btn-outline" href="https://www.instagram.com/bubbles.petssalon/" target="_blank" rel="noreferrer">@bubbles.petssalon</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="block">
+    <div class="sec-head">
+      <h2 class="sec-title">What reviewers praise</h2>
+      <p class="sec-sub">Summarised from the salon's public listing overview — 4.8 stars across 240+ reviews.</p>
+    </div>
+    <div class="praise">
+      <figure><figcaption>Gentle, knowledgeable staff</figcaption><blockquote>Reviewers call the team kind toward animals and good at reading nervous pets.</blockquote></figure>
+      <figure><figcaption>Spotless salon</figcaption><blockquote>“Extremely clean and well-sanitised” comes up again and again, with play areas for pets.</blockquote></figure>
+      <figure><figcaption>Quick, with care</figcaption><blockquote>Fast, attentive service that still sweats the small details — and a good range of products in store.</blockquote></figure>
+    </div>
+  </section>
+
+  <!-- Booking -->
+  <section class="block" id="book">
+    <div class="sec-head">
+      <h2 class="sec-title">Book an appointment</h2>
+      <p class="sec-sub">Takes under a minute. Fill it in and send — the booking opens in WhatsApp, ready to go.
+        The salon confirms your time and price before your visit. Nothing is charged online.</p>
+    </div>
+
+    <div class="book-card">
+      <form id="bookForm" novalidate>
+        <div class="book-grid">
+          <div>
+            <fieldset>
+              <legend>1 · Service</legend>
+              <div class="pick-grid" id="servicePick"></div>
+            </fieldset>
+            <fieldset>
+              <legend>2 · Your pet</legend>
+              <div class="seg" id="petTypePick" role="group" aria-label="Pet type">
+                <button type="button" class="pick" data-value="dog" aria-pressed="true">Dog</button>
+                <button type="button" class="pick" data-value="cat" aria-pressed="false">Cat</button>
+                <button type="button" class="pick" data-value="other" aria-pressed="false">Other</button>
+              </div>
+              <div class="two">
+                <div>
+                  <label for="petName">Pet's name</label>
+                  <input id="petName" name="petName" placeholder="e.g. Milo" autocomplete="off">
+                </div>
+                <div>
+                  <label for="petSize">Size</label>
+                  <select id="petSize">
+                    <option value="small">Small (under 10 kg)</option>
+                    <option value="medium">Medium (10–25 kg)</option>
+                    <option value="large">Large (over 25 kg)</option>
+                  </select>
+                </div>
+              </div>
+              <label>Add-ons <span class="opt">(optional)</span></label>
+              <div class="chips" id="addOnPick"></div>
+            </fieldset>
+          </div>
+
+          <div>
+            <fieldset>
+              <legend>3 · Day &amp; time</legend>
+              <label for="date" style="margin-top:0">Date</label>
+              <input id="date" type="date" required>
+              <p class="hint" id="dateHint"></p>
+              <div class="slots" id="slotPick" role="group" aria-label="Available times"></div>
+            </fieldset>
+            <fieldset>
+              <legend>4 · Your details</legend>
+              <div class="two">
+                <div>
+                  <label for="ownerName" style="margin-top:0">Your name</label>
+                  <input id="ownerName" placeholder="e.g. Sara Ahmed" autocomplete="name">
+                </div>
+                <div>
+                  <label for="phone" style="margin-top:0">Phone / WhatsApp</label>
+                  <input id="phone" type="tel" placeholder="05x xxx xxxx" autocomplete="tel">
+                </div>
+              </div>
+              <label for="notes">Notes <span class="opt">(breed, coat, nerves, boarding dates…)</span></label>
+              <textarea id="notes" rows="3" placeholder="e.g. Pomeranian, double coat, a bit nervous with dryers"></textarea>
+            </fieldset>
+          </div>
+        </div>
+
+        <p class="error" id="formError" role="alert"></p>
+        <button type="submit" class="btn btn-coral submit" id="submitBtn">Request booking</button>
+        <p class="center-note">No payment online. The salon confirms price and time before your visit.</p>
+      </form>
+
+      <div class="confirm" id="confirmPanel" role="status">
+        <p class="ok"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Almost done — one tap to send</p>
+        <h3 id="confirmTitle"></h3>
+        <dl id="confirmDetails"></dl>
+        <p class="hint" style="font-size:.95rem">Tap below and your booking opens in WhatsApp, already written out.
+          Press send there and the salon has it. Prefer Instagram? Copy the message and paste it into a DM instead.</p>
+        <div class="btn-row">
+          <a class="btn btn-wa" id="waLink" href="#" target="_blank" rel="noreferrer">Send booking on WhatsApp</a>
+          <button type="button" class="btn btn-outline" id="copyBtn">Copy booking message</button>
+          <a class="btn btn-outline" href="tel:+97167675045">Call the salon</a>
+          <button type="button" class="link-btn" id="againBtn">Book another pet</button>
+        </div>
+        <p class="hint" id="copyNote" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visit -->
+  <section class="block split" id="visit" style="align-items:start">
+    <div>
+      <h2 class="sec-title">Visit us</h2>
+      <address>
+        <p>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Alkhaf 7 Building, Muwaileh Commercial,<br>Sharjah, UAE</span>
+        </p>
+        <p>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.5 2.9.7a2 2 0 0 1 1.6 2Z"/></svg>
+          <a href="tel:+97167675045">06 767 5045</a>
+        </p>
+        <p>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5" fill="currentColor"/></svg>
+          <a href="https://www.instagram.com/bubbles.petssalon/" target="_blank" rel="noreferrer">Instagram @bubbles.petssalon</a>
+        </p>
+      </address>
+      <div class="btn-row">
+        <a class="btn btn-accent" href="https://2gis.ae/sharjah/firm/70000001060565422" target="_blank" rel="noreferrer">Get directions</a>
+      </div>
+    </div>
+    <div class="hours">
+      <h3>Opening hours</h3>
+      <ul>
+        <li><span>Saturday – Thursday</span><b>11 AM – 9 PM</b></li>
+        <li><span>Friday</span><b>2 PM – 10 PM</b></li>
+      </ul>
+      <p class="status" style="margin:1rem 0 0"><span class="dot" id="statusDot2"></span><span id="statusText2">Checking hours…</span></p>
+      <img src="assets/cat-groom.jpg" alt="Cat being groomed calmly in a salon" loading="lazy">
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block">
+    <div class="sec-head"><h2 class="sec-title">Good to know</h2></div>
+    <details><summary>How much does grooming cost?</summary>
+      <p>It depends on breed, size and coat condition, which is why this demo doesn't invent a price list.
+      In the live version the salon's real prices would sit here, and your exact price is confirmed before your visit.</p></details>
+    <details><summary>Do you groom cats as well as dogs?</summary>
+      <p>Yes — cats get calm, gentle handling, and nervous pets of both kinds are welcome. Mention any nerves in the booking notes.</p></details>
+    <details><summary>Can I board my pet or buy supplies?</summary>
+      <p>Yes. Bubbles offers pet sitting/boarding and sells food, accessories and grooming products in store.
+      Use the Boarding &amp; Daycare or Supplies Pickup booking options.</p></details>
+    <details><summary>How does the rescue part work?</summary>
+      <p>50% of every service or purchase goes towards helping homeless animals of the UAE.
+      Follow @bubbles.petsrescue on Instagram to see the work.</p></details>
+    <details><summary>What if I need to change or cancel?</summary>
+      <p>Reply in the same WhatsApp thread you booked on, or call the salon on 06 767 5045 with your booking reference.</p></details>
+  </section>
+
+  <!-- Pitch -->
+  <section class="pitch">
+    <h2>For the Bubbles team</h2>
+    <p class="big-text">Right now your Google listing points to Instagram, so 240+ happy reviews still end in
+      “DM to book”. This page turns that demand into confirmed appointments: link it from your Instagram bio
+      and Google profile, and bookings arrive in WhatsApp already written out — service, pet, day, time —
+      instead of a chat thread you have to untangle. Your real prices, photos and WhatsApp number slot straight in.</p>
+    <div class="pitch-grid">
+      <div><b>Fewer missed bookings</b><p>Customers book at midnight without waiting for a reply.</p></div>
+      <div><b>Every booking, complete</b><p>Service, pet size, add-ons and phone number in one message — no twenty questions.</p></div>
+      <div><b>Your rescue story, front and centre</b><p>The 50% promise becomes the reason people choose you.</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <b>Bubbles Pets Salon · Muwaileh Commercial, Sharjah</b>
+    <p>Demo concept, not the salon's official website. Business details from public listings: rating, hours and
+      address via <a href="https://exa.ai/library/place/3tmb4gkjwzw" target="_blank" rel="noreferrer">the salon's place listing</a>,
+      about text via <a href="https://petsguide.ae/businesses/bubbles-pets-salon" target="_blank" rel="noreferrer">Petsguide</a>.
+      Verify before relying on them. Demo photos are generic grooming imagery.</p>
+  </footer>
+</main>
+
+<div class="mobile-bar">
+  <div class="in">
+    <a class="btn btn-outline" href="tel:+97167675045">Call salon</a>
+    <a class="btn btn-coral" href="#book">Book now</a>
+  </div>
+</div>
+
+<script>
+"use strict";
+/* Salon WhatsApp number (international format, digits only).
+   Demo uses the salon's listed number — swap in their WhatsApp mobile when live. */
+var WHATSAPP_NUMBER = "97167675045";
+
+var SERVICES = [
+  {name:"Bath & Blow-Dry", img:"assets/bath-dog.jpg", alt:"Small dog covered in soap bubbles during a bath",
+   blurb:"Warm bath, gentle shampoo, blow-dry and brush-out. The classic Bubbles reset.",
+   includes:["Bath & shampoo","Blow-dry","Brush-out","Nail check"], duration:"About 1 hour"},
+  {name:"Full Groom", img:"assets/haircut.jpg", alt:"Groomer trimming a dog's coat with scissors in a salon",
+   blurb:"Bath plus a breed-appropriate haircut and styling, finished to the small details reviewers praise.",
+   includes:["Everything in Bath","Haircut & styling","Nail trim","Ear cleaning"], duration:"About 2 hours"},
+  {name:"Cat Groom", img:"assets/cat-groom.jpg", alt:"Tabby cat being brushed calmly on a grooming table",
+   blurb:"Calm, dog-free handling for cats: brush-out, bath if tolerated, nails and tidy-up.",
+   includes:["Brush-out","Nail trim","Ear check","Gentle handling"], duration:"About 1 hour"},
+  {name:"Puppy / Kitten Intro", img:"assets/bath-dog.jpg", alt:"Young small dog in a bubble bath looking at the camera",
+   blurb:"A short, positive first salon visit so young pets learn grooming is nothing to fear.",
+   includes:["Gentle bath","Soft drying","Brush & cuddles","Nail tip"], duration:"About 45 minutes"},
+  {name:"Boarding & Daycare", img:"assets/daycare.jpg", alt:"Dogs playing together in an indoor daycare play area",
+   blurb:"Supervised play areas and short stays while you're away. Tell us dates in the notes.",
+   includes:["Play area time","Feeding as instructed","Rest space","Photo updates*"], duration:"Half or full day"},
+  {name:"Supplies Pickup", img:"assets/cat-groom.jpg", alt:"Cat on a grooming table in a bright salon",
+   blurb:"Pet food, accessories and grooming products. Reserve ahead, pick up without waiting.",
+   includes:["Food & treats","Accessories","Shampoos & brushes","Ready at counter"], duration:"Ready same day"}
+];
+var ADD_ONS = ["Nail trim","Ear cleaning","De-shedding","Spa treatment"];
+
+var state = {service:"Full Groom", petType:"dog", addOns:[], slot:""};
+
+function $(id){return document.getElementById(id)}
+function esc(s){return s.replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+
+/* Dubai-local "now" */
+function dubaiNow(){
+  var parts = new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Dubai",year:"numeric",month:"2-digit",day:"2-digit",
+    hour:"2-digit",minute:"2-digit",hourCycle:"h23",weekday:"short"}).formatToParts(new Date());
+  var get=function(t){for(var i=0;i<parts.length;i++)if(parts[i].type===t)return parts[i].value;return""};
+  return {date:get("year")+"-"+get("month")+"-"+get("day"),hour:+get("hour"),minute:+get("minute"),weekday:get("weekday")};
+}
+function hoursFor(dateStr){
+  var day = new Date(dateStr+"T00:00:00").getDay(); /* 5 = Friday */
+  return day===5 ? {open:14,close:22,label:"Friday hours 2–10 PM"} : {open:11,close:21,label:"Open 11 AM–9 PM"};
+}
+function fmtHour(h){return h===12?"12 PM":(h<12?h+" AM":(h-12)+" PM")}
+function prettyDate(dateStr){
+  var d=new Date(dateStr+"T00:00:00");
+  return isNaN(d)?dateStr:d.toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short",year:"numeric"});
+}
+function addDays(dateStr,n){
+  var d=new Date(dateStr+"T00:00:00Z");d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10);
+}
+
+/* Open-now status */
+(function(){
+  var now=dubaiNow(), h=hoursFor(now.date), t=now.hour+now.minute/60;
+  var open=t>=h.open&&t<h.close;
+  var label=open?"Open now · closes "+fmtHour(h.close):"Opens "+fmtHour(h.open)+(t>=h.close?" tomorrow":" today");
+  ["statusText","statusText2"].forEach(function(id){$(id).textContent=label});
+  ["statusDot","statusDot2"].forEach(function(id){if(open)$(id).classList.add("open")});
+})();
+
+/* Service cards */
+var checkSvg='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
+$("serviceCards").innerHTML = SERVICES.map(function(s){
+  return '<article class="card"><img src="'+s.img+'" alt="'+esc(s.alt)+'" loading="lazy"><div class="card-body">'
+    +'<div class="card-top"><h3>'+esc(s.name)+'</h3><span class="dur">'+esc(s.duration)+'</span></div>'
+    +'<p class="blurb">'+esc(s.blurb)+'</p><ul>'
+    + s.includes.map(function(i){return "<li>"+checkSvg+esc(i)+"</li>"}).join("")
+    +'</ul><button type="button" class="btn btn-accent book-service" data-service="'+esc(s.name)+'" aria-label="Book '+esc(s.name)+'">Book '+esc(s.name)+'</button>'
+    +"</div></article>";
+}).join("");
+
+/* Pickers */
+function renderServicePick(){
+  $("servicePick").innerHTML = SERVICES.map(function(s){
+    return '<button type="button" class="pick" data-service="'+esc(s.name)+'" aria-pressed="'+(state.service===s.name)+'">'+esc(s.name)+"</button>";
+  }).join("");
+}
+function renderAddOns(){
+  $("addOnPick").innerHTML = ADD_ONS.map(function(a){
+    var on=state.addOns.indexOf(a)>-1;
+    return '<button type="button" class="chip" data-addon="'+esc(a)+'" aria-pressed="'+on+'">'+(on?"✓ ":"+ ")+esc(a)+"</button>";
+  }).join("");
+}
+function setPetType(t){
+  state.petType=t;
+  var btns=$("petTypePick").querySelectorAll(".pick");
+  for(var i=0;i<btns.length;i++)btns[i].setAttribute("aria-pressed",btns[i].dataset.value===t?"true":"false");
+}
+function setService(name){
+  state.service=name;
+  if(name==="Cat Groom")setPetType("cat");
+  renderServicePick();updateSubmit();
+}
+document.addEventListener("click",function(e){
+  var b=e.target.closest("button");if(!b)return;
+  if(b.classList.contains("book-service")){
+    setService(b.dataset.service);
+    $("book").scrollIntoView({behavior:"smooth"});
+  }else if(b.parentElement&&b.parentElement.id==="servicePick"){
+    setService(b.dataset.service);
+  }else if(b.parentElement&&b.parentElement.id==="petTypePick"){
+    setPetType(b.dataset.value);
+  }else if(b.dataset.addon){
+    var i=state.addOns.indexOf(b.dataset.addon);
+    if(i>-1)state.addOns.splice(i,1);else state.addOns.push(b.dataset.addon);
+    renderAddOns();
+  }else if(b.classList.contains("slot")){
+    state.slot=b.dataset.slot;renderSlots();updateSubmit();
+  }
+});
+
+/* Date + slots */
+var today=dubaiNow().date;
+var dateInput=$("date");
+dateInput.min=today;dateInput.max=addDays(today,30);dateInput.value=today;
+function renderSlots(){
+  var date=dateInput.value||today, h=hoursFor(date), now=dubaiNow();
+  $("dateHint").textContent=prettyDate(date)+" · "+h.label;
+  var html="";
+  for(var hr=h.open;hr<h.close;hr++){
+    var slot=(hr<10?"0":"")+hr+":00";
+    var past=date===now.date&&(hr<=now.hour);
+    html+='<button type="button" class="slot" data-slot="'+slot+'" aria-pressed="'+(state.slot===slot)+'"'
+      +(past?' disabled aria-label="'+fmtHour(hr)+', time passed"':"")+">"+fmtHour(hr)+"</button>";
+  }
+  $("slotPick").innerHTML=html;
+}
+dateInput.addEventListener("change",function(){state.slot="";renderSlots();updateSubmit()});
+
+function updateSubmit(){
+  $("submitBtn").textContent="Request "+state.service
+    +(state.slot?" · "+prettyDate(dateInput.value||today)+" at "+fmtHour(+state.slot.slice(0,2)):"");
+}
+
+/* Submit -> WhatsApp message */
+var lastMessage="";
+$("bookForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  var petName=$("petName").value.trim(), owner=$("ownerName").value.trim(),
+      phone=$("phone").value.trim(), notes=$("notes").value.trim(), size=$("petSize").value;
+  var err="";
+  if(!petName)err="Tell us your pet's name so the salon can greet them properly.";
+  else if(!state.slot)err="Pick a time slot for the appointment.";
+  else if(!owner)err="Tell us your name.";
+  else if(phone.replace(/\D/g,"").length<7)err="Enter a phone number the salon can reach you on.";
+  var errEl=$("formError");
+  if(err){errEl.textContent=err;errEl.classList.add("show");errEl.scrollIntoView({behavior:"smooth",block:"center"});return}
+  errEl.classList.remove("show");
+
+  var ref="BUB-"+Math.random().toString(36).slice(2,7).toUpperCase();
+  var when=prettyDate(dateInput.value)+" at "+fmtHour(+state.slot.slice(0,2));
+  var lines=[
+    "Hi Bubbles Pets Salon! I'd like to book (ref "+ref+"):",
+    "• Service: "+state.service,
+    "• Pet: "+petName+" ("+state.petType+", "+size+")",
+    "• When: "+when
+  ];
+  if(state.addOns.length)lines.push("• Add-ons: "+state.addOns.join(", "));
+  lines.push("• Name: "+owner,"• Phone: "+phone);
+  if(notes)lines.push("• Notes: "+notes);
+  lines.push("Please confirm the time and price. Thank you!");
+  lastMessage=lines.join("\n");
+
+  $("waLink").href="https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(lastMessage);
+  $("confirmTitle").textContent=petName+" · "+state.service;
+  $("confirmDetails").innerHTML=
+    "<div><dt>When</dt><dd>"+esc(when)+"</dd></div>"
+    +'<div><dt>Reference</dt><dd class="ref">'+esc(ref)+"</dd></div>"
+    +"<div><dt>Pet</dt><dd>"+esc(petName)+" · "+esc(state.petType)+" · "+esc(size)+"</dd></div>"
+    +"<div><dt>Add-ons</dt><dd>"+(state.addOns.length?esc(state.addOns.join(", ")):"None")+"</dd></div>";
+  $("copyNote").textContent="";
+  $("bookForm").style.display="none";
+  $("confirmPanel").classList.add("show");
+  $("confirmPanel").scrollIntoView({behavior:"smooth",block:"center"});
+});
+
+$("copyBtn").addEventListener("click",function(){
+  function done(ok){$("copyNote").textContent=ok?"Copied — paste it into WhatsApp or an Instagram DM to the salon.":"Copy didn't work here — use the WhatsApp button instead."}
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(lastMessage).then(function(){done(true)},function(){done(false)});
+  }else done(false);
+});
+$("againBtn").addEventListener("click",function(){
+  $("confirmPanel").classList.remove("show");
+  $("bookForm").style.display="";
+  state.slot="";renderSlots();updateSubmit();
+});
+
+renderServicePick();renderAddOns();renderSlots();updateSubmit();
+</script>
+</body>
+</html>
